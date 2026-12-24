@@ -1,7 +1,6 @@
 {
   "compilerOptions": {
-    "ignoreDeprecations": "5.0",
-    "target": "ES2017",
+    "target": "es2023",
     "lib": [
       "dom",
       "dom.iterable",
